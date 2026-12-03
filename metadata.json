@@ -1,0 +1,6 @@
+{
+  "name": "SpendSense-AI",
+  "description": "Smart personal finance management platform with real-time budgeting, transaction tracking, and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
